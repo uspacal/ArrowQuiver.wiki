@@ -20,16 +20,18 @@ The quiver has already 8 arrows in it and looks like that:
 
 **Step three:** Shoot your enimies!
 
+Arrow can be removed while right clicking with empty curson an quiver. 
+
 
 # Conditions:
   **The quiver needs to be in your inventory.**
 
   **The quiver needs to hold arrows.**
 
-  **Your inventory needs to have a free space which is not your off hand.**
+  **Your inventory needs to have a free space which can be your off hand.**
 
 
 # Information:
-  -Arrows can't be removed.
+ 
 
   -Works with bow and crossbow.
