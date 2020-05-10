@@ -37,4 +37,4 @@ Arrow can be removed while right clicking with empty curson an quiver.
   -Works with bow and crossbow.
 
 ### Download:
-http://www.mediafire.com/file/viys4de4z5zf34h/quiver.jar/file
+http://www.mediafire.com/folder/abke7po21ugii/ArrowQuiver
